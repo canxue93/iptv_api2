@@ -1,5 +1,5 @@
 更新日期,#genre#
-2026-12-06,https://cnb.cool/junchao.tang/jtv/-/git/raw/main/Pictures/Robot.mp4
+2026-12-07,https://cnb.cool/junchao.tang/jtv/-/git/raw/main/Pictures/Robot.mp4
 CR频道,#genre#
 METART,http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6233/manifest.m3u8$IPV4•线路1
 METART,http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6233/manifest.m3u8$IPV4•线路2
@@ -169,24 +169,23 @@ ADULT 3,tvbus://3nKHqqC6PpjSgVjin3xodFrWNhMnnB9Yd2sjQn7rrSyF6V48Xf$IPV4•线路
 ADULT 8,tvbus://4kX57AbBFf3yPpdpGTnZsTZTeXgARcAAyMCMTWJL1W864t3v5E$IPV4•线路1
 ADULT 8,tvbus://4kX57AbBFf3yPpdpGdnvM5UGyUVJJe3Jm989bvAkiBekpC2sdA$IPV4•线路2
 Mature NL,http://live.mycamtv.com/bigtits.m3u8$IPV4
-BLUE HUSTLER HD,http://ysift55.xyz/live/EYUQB6N/44ASXGS/1088233.ts$IPV4
+BLUE HUSTLER HD,http://ysift55.xyz/live/Papis0605/4ZVG7R5/1088233.ts$IPV4
 EROX HD,tvbus://3GN7Ynqnc45w6YAnCqPhknHwQmBdr8Po4bDAjQcwEE7iPLSCe4$IPV4•线路1
 EROX HD,tvbus://3GN7Ynqnc45w6YAnCgkW5PSpDbgaiuw74gypdvMDBzheF9fc2r$IPV4•线路2
-PLAYBOY TV,http://mtayeh.ottb.xyz/live/774710333494/659822672281/59169.ts$IPV4•线路1
-PLAYBOY TV,http://ysift55.xyz/live/EYUQB6N/44ASXGS/269917.ts$IPV4•线路2
+PLAYBOY TV,http://ysift55.xyz/live/Papis0605/4ZVG7R5/269917.ts$IPV4
 SIRINA 1 FHD,tvbus://3YpNaHBYR8Cwd4Eir8Q6WnTdgVAodG3L58b7EhhPLcvH3VpyJM$IPV4•线路1
 SIRINA 1 FHD,tvbus://3YpNaHBYR8Cwd4EirEfv5FuVAEHSgfYQAHYyWytRzK1LjgH18d$IPV4•线路2
-SIRINA 2 FHD,http://ysift55.xyz/live/EYUQB6N/44ASXGS/71507.ts$IPV4
+SIRINA 2 FHD,http://ysift55.xyz/live/Papis0605/4ZVG7R5/71507.ts$IPV4
 SIRINA 3 FHD,tvbus://3FEVKq9g5BEwqYzib19hsMHk1nfLE6d4MD8HNNAuUSssrf7gPe$IPV4•线路1
 SIRINA 3 FHD,tvbus://3FEVKq9g5BEwqYzibFYmocseXebUJxEnacPgnVUZwX9tyFDRvh$IPV4•线路2
-SUGARBABES FHD,http://ysift55.xyz/live/EYUQB6N/44ASXGS/1382478.ts$IPV4
+SUGARBABES FHD,http://ysift55.xyz/live/Papis0605/4ZVG7R5/1382478.ts$IPV4
 LEO TV,http://23.237.104.106:8080/USA_WE_TV/tracks-v1a1/mono.m3u8$IPV4
 COUGARS TV HD,http://162.212.178.70:4842/bysid/802,239.108.3.34:49152$IPV4•线路1
 COUGARS TV HD,http://162.212.178.69:4442/bysid/802,236.4.3.34:49152$IPV4•线路2
 COUGARS TV HD,http://162.212.178.69:4042/bysid/802,236.0.3.34:49152$IPV4•线路3
-EXEGIRLS TV HD,http://ysift55.xyz/live/EYUQB6N/44ASXGS/1403615.ts$IPV4
+EXEGIRLS TV HD,http://ysift55.xyz/live/Papis0605/4ZVG7R5/1403615.ts$IPV4
 APHRODITE TV HD,http://162.212.178.69:4242/bysid/10,236.2.0.10:49152$IPV4
-FRANCESEX TV HD,http://ysift55.xyz/live/EYUQB6N/44ASXGS/169717.ts$IPV4
+FRANCESEX TV HD,http://ysift55.xyz/live/Papis0605/4ZVG7R5/169717.ts$IPV4
 NIGHT TV HD,tvbus://3ii8oMcMAuGfgSU2RY7LgNAuLQqoPkGAzy9rn9juBGb4n8Jtvp$IPV4•线路1
 NIGHT TV HD,tvbus://3ii8oMcMAuGfgSU2RrR3KJigKs9X3pia8YbHeiPgB2xb7b4MsR$IPV4•线路2
 REALITY KINGS TV,http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6266/manifest.m3u8$IPV4•线路1
@@ -205,10 +204,9 @@ MATURE 2,tvbus://3xpDDGSVArTL7v1c8hJn99LGZSMa43AFPxb8j8MhwgLbfBh8H4$IPV4•线�
 MATURE 2,tvbus://3xpDDGSVArTL7v1c8oDutPwafMWT8KB4XMixBjRSTog8rKFnYc$IPV4•线路2
 BIG TITS 3,tvbus://37MLQNqRJn8bWQw57TCNkFSBn2aWRjpFxsH9BKs1M97raQFD1N$IPV4•线路1
 BIG TITS 3,tvbus://37MLQNqRJn8bWQw57Mkhu3zWJ1fYE3t6cTZgGtXkN1KkKVkudk$IPV4•线路2
-BIG TITS 3,http://mtayeh.ottb.xyz/live/774710333494/659822672281/58579.ts$IPV4•线路3
-BIG TITS 3,http://tv.cloudcdn.me:80/live.ts?channelId=133115&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6$IPV4•线路4
-BIG TITS 3,http://31.43.191.125:8080/restream/restream/34632$IPV4•线路5
-BIG TITS 3,http://ysift55.xyz/live/EYUQB6N/44ASXGS/1052430.ts$IPV4•线路6
+BIG TITS 3,http://tv.cloudcdn.me:80/live.ts?channelId=133115&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6$IPV4•线路3
+BIG TITS 3,http://31.43.191.125:8080/restream/restream/34632$IPV4•线路4
+BIG TITS 3,http://ysift55.xyz/live/Papis0605/4ZVG7R5/1052430.ts$IPV4•线路5
 BABES TV,http://31.43.191.125:8080/restream/restream/34633$IPV4
 SLTV ADULT 1 HD,https://dash2.antik.sk/live/test_slo1_tizen/playlist.m3u8$IPV4
 SLTV ADULT 2 HD,https://dash2.antik.sk/live/test_slo2_tizen/playlist.m3u8$IPV4
@@ -223,9 +221,9 @@ JULESJORDAN 1,http://162.212.178.70:4842/bysid/812,239.108.3.44:49152$IPV4•线
 JULESJORDAN 1,http://162.212.178.69:4442/bysid/812,236.4.3.44:49152$IPV4•线路2
 JULESJORDAN 1,http://162.212.178.69:4042/bysid/812,236.0.3.44:49152$IPV4•线路3
 MOFOS 1,https://test02.mdn.ors.at/orf/orf1/qxa/manifest.m3u8$IPV4
-BLUETV GANGBANG HD,http://ysift55.xyz/live/EYUQB6N/44ASXGS/269827.ts$IPV4
-FUXTV DEEPER HD,http://ysift55.xyz/live/EYUQB6N/44ASXGS/521134.ts$IPV4
-REDLIGHTTV NEW SENSATIONS HD,http://ysift55.xyz/live/EYUQB6N/44ASXGS/332166.ts$IPV4
+BLUETV GANGBANG HD,http://ysift55.xyz/live/Papis0605/4ZVG7R5/269827.ts$IPV4
+FUXTV DEEPER HD,http://ysift55.xyz/live/Papis0605/4ZVG7R5/521134.ts$IPV4
+REDLIGHTTV NEW SENSATIONS HD,http://ysift55.xyz/live/Papis0605/4ZVG7R5/332166.ts$IPV4
 SEXBOX 2,http://ebsonairios.ebs.co.kr/ebs2tablet500k/tablet500k/ebs2tablet500k.index.m3u8?$IPV4
 SLTV PORNBOX 1,http://rtmp.tvpro-online.ru/hls/ch1.m3u8$IPV4
 Babes,http://212.102.38.45/live/test_basbes_hd_hevc/playlist.m3u8$IPV4
@@ -244,12 +242,10 @@ Blacked HD,http://live.redtraffic.xyz/cuckold.m3u8$IPV4
 Blowjob Red TV,mitv://generationnexxxt.com:19806/885bb543b9cb4bbeb5bcfe518fb90780$IPV4•线路1
 Blowjob Red TV,http://iptv.4666888.xyz/iptv2A.php?id=51$IPV4•线路2
 Blowjob Red TV,https://www.caonizuzong.cc.cd/4gtv?id=4gtv-ive059$IPV4•线路3
-Blowjob Red TV,http://tv.cloudcdn.me:80/live.ts?channelId=46797&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6$IPV4•线路4
+Blowjob Red TV,http://tv.cloudcdn.me:80/live.ts?channelId=46797&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6$IPV4•线路4
 Blowjob Red TV,http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/220914$IPV4•线路5
 Blowjob Red TV,http://kstv.us:8080/live/stephanierb/5494609031/15958.ts$IPV4•线路6
 Blowjob Red TV,http://kytv.xyz:80/live/brendan1/brendan1/1852103.ts$IPV4•线路7
-Blowjob Red TV,http://flordecota.fit:80/042539835803296/NjznEfPN17/17698$IPV4•线路8
-Blowjob Red TV,http://flordecota.fit:80/042539835803296/NjznEfPN17/108866$IPV4•线路9
 Brunette Adult TV,http://live.mycamtv.com/brunette.m3u8$IPV4
 Club 17,https://t0.97img.com/a1001885/a.m3u8$IPV4
 Compilation Adult TV,http://cdn.adultiptv.net/compilation.m3u8$IPV4•线路1
@@ -310,9 +306,10 @@ PORNSTERS 3,tvbus://4qF7fyEY5vePA4srPabKXRQZ5xt7xf8SfndPK1u1ixzx4pzpFs$IPV4•�
 PORNSTERS 3,tvbus://4qF7fyEY5vePA4srPT9MHtPAKRGo99Kz8EBuC4HnE2JhEyMEGd$IPV4•线路2
 PORNSTERS 4,tvbus://4raGqo5WLm3fEiz9EnyjgmM3uEFK3kA4PTEcaQv7haQQaeRyXb$IPV4•线路1
 PORNSTERS 4,tvbus://4raGqo5WLm3fEiz9EsVTtfCKGbGoSqeqc9Bvb9829UHpqVB79Z$IPV4•线路2
-PORNSTERS 5,http://tv.cloudcdn.me:80/live.ts?channelId=78867&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6$IPV4
-PORNSTERS 6,http://mtayeh.ottb.xyz/live/774710333494/659822672281/14416.ts$IPV4
-PORNSTERS 7,http://tv.cloudcdn.me:80/live.ts?channelId=129134&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6$IPV4
+PORNSTERS 5,http://tv.cloudcdn.me:80/live.ts?channelId=78867&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6$IPV4
+PORNSTERS 6,tvbus://3mJskCCr8GoSapwSk8UgDo4uBRHC8biF7v1A1raPen7xtZdbmF$IPV4•线路1
+PORNSTERS 6,tvbus://3mJskCCr8GoSapwSkF8GTQGGNQ5T5kqGkVqQJdfD7kopawRX9J$IPV4•线路2
+PORNSTERS 7,http://tv.cloudcdn.me:80/live.ts?channelId=129134&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6$IPV4
 MILF Red TV,https://mp.panelchs.com:1936/8044/8044/playlist.m3u8$IPV4
 RK Prime,mitv://generationnexxxt.com:19806/fc56480dab3541a6a99d66c3d2048526$IPV4
 RK TV,tvbus://4LHYkUCsA3vxw6Vi55GJ8PUrfDnmcAeLYsYG3Bg9zC3xnJQSnc$IPV4•线路1
@@ -341,7 +338,7 @@ PINK EROTICA 1,http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6255/manifest.m3
 Family Swap,https://family-rakuten-tv-uk.fast.rakuten.tv/v1/manifest/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6203/0426b7a3-6dd5-4a24-ac4c-22227a2b2f9d/4.m3u8$IPV4
 Family Strokes,https://jmp2.uk/plu-5f77939a630f530007dde654.m3u8$IPV4
 BBC Pie,https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8$IPV4•线路1
-BBC Pie,http://tv.cloudcdn.me:80/live.ts?channelId=133067&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6$IPV4•线路2
+BBC Pie,http://tv.cloudcdn.me:80/live.ts?channelId=133067&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6$IPV4•线路2
 BBC Pie,https://jmp2.uk/plu-65d92a8c8b24c80008e285c0.m3u8$IPV4•线路3
 BBC Pie,ttps://jmp2.uk/stvp-US4000033L$IPV4•线路4
 Bang POV,https://www.btv.ro/hls/banat-tv.m3u8$IPV4
