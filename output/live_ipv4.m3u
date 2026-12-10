@@ -1,150 +1,214 @@
 #EXTM3U x-tvg-url="https://epg.v1.mk/fy.xml","http://epg.51zmt.top:8000/e.xml","https://epg.pw/xmltv/epg_CN.xml","https://epg.pw/xmltv/epg_HK.xml","https://epg.pw/xmltv/epg_TW.xml"
-#EXTINF:-1 tvg-id="1" tvg-name="2026-12-09" tvg-logo="https://cnb.cool/junchao.tang/jtv/-/git/raw/main/Pictures/Chao.png" group-title="更新日期",2026-12-09
+#EXTINF:-1 tvg-id="1" tvg-name="2026-12-10" tvg-logo="https://cnb.cool/junchao.tang/jtv/-/git/raw/main/Pictures/Chao.png" group-title="更新日期",2026-12-10
 https://cnb.cool/junchao.tang/jtv/-/git/raw/main/Pictures/Robot.mp4
 #EXTINF:-1 tvg-id="1" tvg-name="METART" tvg-logo="./pic/logosMETART.png" group-title="CR频道",METART
-http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6233/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/6233/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="METART" tvg-logo="./pic/logosMETART.png" group-title="CR频道",METART
-http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6233/manifest.m3u8$IPV4•线路2
+http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6233/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="METART" tvg-logo="./pic/logosMETART.png" group-title="CR频道",METART
+http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6233/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="DIGITALDESIRE" tvg-logo="./pic/logosDIGITALDESIRE.png" group-title="CR频道",DIGITALDESIRE
-http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6195/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/6195/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="DIGITALDESIRE" tvg-logo="./pic/logosDIGITALDESIRE.png" group-title="CR频道",DIGITALDESIRE
-http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6195/manifest.m3u8$IPV4•线路2
+http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6195/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="DIGITALDESIRE" tvg-logo="./pic/logosDIGITALDESIRE.png" group-title="CR频道",DIGITALDESIRE
+http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6195/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="Playboy PLUS" tvg-logo="./pic/logosPlayboy PLUS.png" group-title="CR频道",Playboy PLUS
-http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6242/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/6242/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="Playboy PLUS" tvg-logo="./pic/logosPlayboy PLUS.png" group-title="CR频道",Playboy PLUS
-http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6242/manifest.m3u8$IPV4•线路2
+http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6242/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="Playboy PLUS" tvg-logo="./pic/logosPlayboy PLUS.png" group-title="CR频道",Playboy PLUS
+http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6242/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="FEMJOY" tvg-logo="./pic/logosFEMJOY.png" group-title="CR频道",FEMJOY
-http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6212/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/6212/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="FEMJOY" tvg-logo="./pic/logosFEMJOY.png" group-title="CR频道",FEMJOY
-http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6212/manifest.m3u8$IPV4•线路2
+http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6212/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="FEMJOY" tvg-logo="./pic/logosFEMJOY.png" group-title="CR频道",FEMJOY
+http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6212/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="Nubiles" tvg-logo="./pic/logosNubiles.png" group-title="CR频道",Nubiles
-http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6238/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/6238/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="Nubiles" tvg-logo="./pic/logosNubiles.png" group-title="CR频道",Nubiles
-http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6238/manifest.m3u8$IPV4•线路2
+http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6238/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="Nubiles" tvg-logo="./pic/logosNubiles.png" group-title="CR频道",Nubiles
+http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6238/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="Lesbea" tvg-logo="./pic/logosLesbea.png" group-title="CR频道",Lesbea
-http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6227/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/6227/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="Lesbea" tvg-logo="./pic/logosLesbea.png" group-title="CR频道",Lesbea
-http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6227/manifest.m3u8$IPV4•线路2
+http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6227/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="Lesbea" tvg-logo="./pic/logosLesbea.png" group-title="CR频道",Lesbea
+http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6227/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="SEXART" tvg-logo="./pic/logosSEXART.png" group-title="CR频道",SEXART
-http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6165/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/6165/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="SEXART" tvg-logo="./pic/logosSEXART.png" group-title="CR频道",SEXART
-http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6165/manifest.m3u8$IPV4•线路2
+http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6165/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="SEXART" tvg-logo="./pic/logosSEXART.png" group-title="CR频道",SEXART
+http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6165/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="clubsweethearts" tvg-logo="./pic/logosclubsweethearts.png" group-title="CR频道",clubsweethearts
-http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6186/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/6186/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="clubsweethearts" tvg-logo="./pic/logosclubsweethearts.png" group-title="CR频道",clubsweethearts
-http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6186/manifest.m3u8$IPV4•线路2
+http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6186/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="clubsweethearts" tvg-logo="./pic/logosclubsweethearts.png" group-title="CR频道",clubsweethearts
+http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6186/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="EVILANGEL" tvg-logo="./pic/logosEVILANGEL.png" group-title="CR频道",EVILANGEL
-http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6199/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/6199/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="EVILANGEL" tvg-logo="./pic/logosEVILANGEL.png" group-title="CR频道",EVILANGEL
-http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6199/manifest.m3u8$IPV4•线路2
+http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6199/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="EVILANGEL" tvg-logo="./pic/logosEVILANGEL.png" group-title="CR频道",EVILANGEL
+http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6199/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="Dorcel TV" tvg-logo="./pic/logosDorcel TV.png" group-title="CR频道",Dorcel TV
-http://88b9da48.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/245/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/245/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="Dorcel TV" tvg-logo="./pic/logosDorcel TV.png" group-title="CR频道",Dorcel TV
-http://88b9da48.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/245/manifest.m3u8$IPV4•线路2
+http://88b9da48.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/245/manifest.m3u8$IPV4•线路2
 #EXTINF:-1 tvg-id="3" tvg-name="Dorcel TV" tvg-logo="./pic/logosDorcel TV.png" group-title="CR频道",Dorcel TV
-http://212.102.38.45/live/test_dorcel_hd_hevc/playlist.m3u8$IPV4•线路3
+http://88b9da48.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/245/manifest.m3u8$IPV4•线路3
+#EXTINF:-1 tvg-id="4" tvg-name="Dorcel TV" tvg-logo="./pic/logosDorcel TV.png" group-title="CR频道",Dorcel TV
+http://212.102.38.45/live/test_dorcel_hd_hevc/playlist.m3u8$IPV4•线路4
 #EXTINF:-1 tvg-id="1" tvg-name="DORCELCLUB" tvg-logo="./pic/logosDORCELCLUB.png" group-title="CR频道",DORCELCLUB
-http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6197/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/6197/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="DORCELCLUB" tvg-logo="./pic/logosDORCELCLUB.png" group-title="CR频道",DORCELCLUB
-http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6197/manifest.m3u8$IPV4•线路2
+http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6197/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="DORCELCLUB" tvg-logo="./pic/logosDORCELCLUB.png" group-title="CR频道",DORCELCLUB
+http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6197/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="ADULTTIME" tvg-logo="./pic/logosADULTTIME.png" group-title="CR频道",ADULTTIME
-http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6166/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/6166/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="ADULTTIME" tvg-logo="./pic/logosADULTTIME.png" group-title="CR频道",ADULTTIME
-http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6166/manifest.m3u8$IPV4•线路2
+http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6166/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="ADULTTIME" tvg-logo="./pic/logosADULTTIME.png" group-title="CR频道",ADULTTIME
+http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6166/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="Private" tvg-logo="./pic/logosPrivate.png" group-title="CR频道",Private
-http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6245/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/6245/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="Private" tvg-logo="./pic/logosPrivate.png" group-title="CR频道",Private
-http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6245/manifest.m3u8$IPV4•线路2
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/243/index.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="Private" tvg-logo="./pic/logosPrivate.png" group-title="CR频道",Private
+http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6245/manifest.m3u8$IPV4•线路3
+#EXTINF:-1 tvg-id="4" tvg-name="Private" tvg-logo="./pic/logosPrivate.png" group-title="CR频道",Private
+http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6245/manifest.m3u8$IPV4•线路4
 #EXTINF:-1 tvg-id="1" tvg-name="babestv" tvg-logo="./pic/logosbabestv.png" group-title="CR频道",babestv
-http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6172/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/6172/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="babestv" tvg-logo="./pic/logosbabestv.png" group-title="CR频道",babestv
-http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6172/manifest.m3u8$IPV4•线路2
+http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6172/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="babestv" tvg-logo="./pic/logosbabestv.png" group-title="CR频道",babestv
+http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6172/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="TINY4K" tvg-logo="./pic/logosTINY4K.png" group-title="CR频道",TINY4K
-http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6258/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/6258/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="TINY4K" tvg-logo="./pic/logosTINY4K.png" group-title="CR频道",TINY4K
-http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6258/manifest.m3u8$IPV4•线路2
+http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6258/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="TINY4K" tvg-logo="./pic/logosTINY4K.png" group-title="CR频道",TINY4K
+http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6258/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="TUSHY" tvg-logo="./pic/logosTUSHY.png" group-title="CR频道",TUSHY
-http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6261/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/6261/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="TUSHY" tvg-logo="./pic/logosTUSHY.png" group-title="CR频道",TUSHY
-http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6261/manifest.m3u8$IPV4•线路2
+http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6261/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="TUSHY" tvg-logo="./pic/logosTUSHY.png" group-title="CR频道",TUSHY
+http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6261/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="VIXEN" tvg-logo="./pic/logosVIXEN.png" group-title="CR频道",VIXEN
-http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6265/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/6265/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="VIXEN" tvg-logo="./pic/logosVIXEN.png" group-title="CR频道",VIXEN
-http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6265/manifest.m3u8$IPV4•线路2
+http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6265/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="VIXEN" tvg-logo="./pic/logosVIXEN.png" group-title="CR频道",VIXEN
+http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6265/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="Desire" tvg-logo="./pic/logosDesire.png" group-title="CR频道",Desire
 http://212.102.38.45/live/test_desire_hd_hevc/playlist.m3u8$IPV4
 #EXTINF:-1 tvg-id="1" tvg-name="Leo TV" tvg-logo="./pic/logosLeo TV.png" group-title="CR频道",Leo TV
-http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6272/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/6272/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="Leo TV" tvg-logo="./pic/logosLeo TV.png" group-title="CR频道",Leo TV
-http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6272/manifest.m3u8$IPV4•线路2
+http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6272/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="Leo TV" tvg-logo="./pic/logosLeo TV.png" group-title="CR频道",Leo TV
+http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6272/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="DDF network" tvg-logo="./pic/logosDDF network.png" group-title="CR频道",DDF network
-http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6217/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/6217/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="DDF network" tvg-logo="./pic/logosDDF network.png" group-title="CR频道",DDF network
-http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6217/manifest.m3u8$IPV4•线路2
+http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6217/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="DDF network" tvg-logo="./pic/logosDDF network.png" group-title="CR频道",DDF network
+http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6217/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="JapanHDV" tvg-logo="./pic/logosJapanHDV.png" group-title="CR频道",JapanHDV
-http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6225/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/6225/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="JapanHDV" tvg-logo="./pic/logosJapanHDV.png" group-title="CR频道",JapanHDV
-http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6225/manifest.m3u8$IPV4•线路2
+http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6225/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="JapanHDV" tvg-logo="./pic/logosJapanHDV.png" group-title="CR频道",JapanHDV
+http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6225/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="Brazzers" tvg-logo="./pic/logosBrazzers.png" group-title="CR频道",Brazzers
-http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6222/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/6222/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="Brazzers" tvg-logo="./pic/logosBrazzers.png" group-title="CR频道",Brazzers
-http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6222/manifest.m3u8$IPV4•线路2
+http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6222/manifest.m3u8$IPV4•线路2
 #EXTINF:-1 tvg-id="3" tvg-name="Brazzers" tvg-logo="./pic/logosBrazzers.png" group-title="CR频道",Brazzers
-http://212.102.38.45/live/test_brazzers_hd_hevc/playlist.m3u8$IPV4•线路3
+http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6222/manifest.m3u8$IPV4•线路3
+#EXTINF:-1 tvg-id="4" tvg-name="Brazzers" tvg-logo="./pic/logosBrazzers.png" group-title="CR频道",Brazzers
+http://212.102.38.45/live/test_brazzers_hd_hevc/playlist.m3u8$IPV4•线路4
 #EXTINF:-1 tvg-id="1" tvg-name="Eroxxx" tvg-logo="./pic/logosEroxxx.png" group-title="CR频道",Eroxxx
-http://88b9da48.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/5015/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/5015/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="Eroxxx" tvg-logo="./pic/logosEroxxx.png" group-title="CR频道",Eroxxx
-http://88b9da48.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/5015/manifest.m3u8$IPV4•线路2
+http://88b9da48.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/5015/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="Eroxxx" tvg-logo="./pic/logosEroxxx.png" group-title="CR频道",Eroxxx
+http://88b9da48.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/5015/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="Extasy" tvg-logo="./pic/logosExtasy.png" group-title="CR频道",Extasy
-http://88b9da48.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/5014/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/5014/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="Extasy" tvg-logo="./pic/logosExtasy.png" group-title="CR频道",Extasy
-http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6201/manifest.m3u8$IPV4•线路2
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/6201/index.m3u8$IPV4•线路2
 #EXTINF:-1 tvg-id="3" tvg-name="Extasy" tvg-logo="./pic/logosExtasy.png" group-title="CR频道",Extasy
-http://88b9da48.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/5014/manifest.m3u8$IPV4•线路3
+http://88b9da48.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/5014/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="4" tvg-name="Extasy" tvg-logo="./pic/logosExtasy.png" group-title="CR频道",Extasy
-http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6201/manifest.m3u8$IPV4•线路4
+http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6201/manifest.m3u8$IPV4•线路4
 #EXTINF:-1 tvg-id="5" tvg-name="Extasy" tvg-logo="./pic/logosExtasy.png" group-title="CR频道",Extasy
-http://212.102.38.45/live/test_extasy_hd_hevc/playlist.m3u8$IPV4•线路5
+http://88b9da48.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/5014/manifest.m3u8$IPV4•线路5
+#EXTINF:-1 tvg-id="6" tvg-name="Extasy" tvg-logo="./pic/logosExtasy.png" group-title="CR频道",Extasy
+http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6201/manifest.m3u8$IPV4•线路6
+#EXTINF:-1 tvg-id="7" tvg-name="Extasy" tvg-logo="./pic/logosExtasy.png" group-title="CR频道",Extasy
+http://212.102.38.45/live/test_extasy_hd_hevc/playlist.m3u8$IPV4•线路7
 #EXTINF:-1 tvg-id="1" tvg-name="EroxHD" tvg-logo="./pic/logosEroxHD.png" group-title="CR频道",EroxHD
-http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6296/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/6296/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="EroxHD" tvg-logo="./pic/logosEroxHD.png" group-title="CR频道",EroxHD
-http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6296/manifest.m3u8$IPV4•线路2
+http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6296/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="EroxHD" tvg-logo="./pic/logosEroxHD.png" group-title="CR频道",EroxHD
+http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6296/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="eXXXotica HD" tvg-logo="./pic/logoseXXXotica HD.png" group-title="CR频道",eXXXotica HD
-http://88b9da48.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/9346/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/9346/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="eXXXotica HD" tvg-logo="./pic/logoseXXXotica HD.png" group-title="CR频道",eXXXotica HD
-http://88b9da48.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/9346/manifest.m3u8$IPV4•线路2
+http://88b9da48.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/9346/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="eXXXotica HD" tvg-logo="./pic/logoseXXXotica HD.png" group-title="CR频道",eXXXotica HD
+http://88b9da48.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/9346/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="Russkay HD" tvg-logo="./pic/logosRusskay HD.png" group-title="CR频道",Russkay HD
-http://88b9da48.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/147/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/147/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="Russkay HD" tvg-logo="./pic/logosRusskay HD.png" group-title="CR频道",Russkay HD
-http://88b9da48.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/147/manifest.m3u8$IPV4•线路2
+http://88b9da48.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/147/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="Russkay HD" tvg-logo="./pic/logosRusskay HD.png" group-title="CR频道",Russkay HD
+http://88b9da48.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/147/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="PENTHOUSE Reality" tvg-logo="./pic/logosPENTHOUSE Reality.png" group-title="CR频道",PENTHOUSE Reality
-http://88b9da48.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/5013/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/5013/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="PENTHOUSE Reality" tvg-logo="./pic/logosPENTHOUSE Reality.png" group-title="CR频道",PENTHOUSE Reality
-http://88b9da48.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/5013/manifest.m3u8$IPV4•线路2
+http://88b9da48.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/5013/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="PENTHOUSE Reality" tvg-logo="./pic/logosPENTHOUSE Reality.png" group-title="CR频道",PENTHOUSE Reality
+http://88b9da48.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/5013/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="PENTHOUSE GOLD" tvg-logo="./pic/logosPENTHOUSE GOLD.png" group-title="CR频道",PENTHOUSE GOLD
-http://88b9da48.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/5011/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/5011/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="PENTHOUSE GOLD" tvg-logo="./pic/logosPENTHOUSE GOLD.png" group-title="CR频道",PENTHOUSE GOLD
-http://88b9da48.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/5011/manifest.m3u8$IPV4•线路2
+http://88b9da48.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/5011/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="PENTHOUSE GOLD" tvg-logo="./pic/logosPENTHOUSE GOLD.png" group-title="CR频道",PENTHOUSE GOLD
+http://88b9da48.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/5011/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="PENTHOUSE PASSION" tvg-logo="./pic/logosPENTHOUSE PASSION.png" group-title="CR频道",PENTHOUSE PASSION
-http://88b9da48.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/5010/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/5010/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="PENTHOUSE PASSION" tvg-logo="./pic/logosPENTHOUSE PASSION.png" group-title="CR频道",PENTHOUSE PASSION
-http://88b9da48.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/5010/manifest.m3u8$IPV4•线路2
+http://88b9da48.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/5010/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="PENTHOUSE PASSION" tvg-logo="./pic/logosPENTHOUSE PASSION.png" group-title="CR频道",PENTHOUSE PASSION
+http://88b9da48.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/5010/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="XXL" tvg-logo="./pic/logosXXL.png" group-title="CR频道",XXL
-http://88b9da48.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/5009/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/5009/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="XXL" tvg-logo="./pic/logosXXL.png" group-title="CR频道",XXL
-http://88b9da48.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/5009/manifest.m3u8$IPV4•线路2
+http://88b9da48.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/5009/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="XXL" tvg-logo="./pic/logosXXL.png" group-title="CR频道",XXL
+http://88b9da48.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/5009/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="Hustler HD" tvg-logo="./pic/logosHustler HD.png" group-title="CR频道",Hustler HD
-http://88b9da48.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/244/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/244/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="Hustler HD" tvg-logo="./pic/logosHustler HD.png" group-title="CR频道",Hustler HD
-http://88b9da48.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/244/manifest.m3u8$IPV4•线路2
-#EXTINF:-1 tvg-id="1" tvg-name="Hustler TV" tvg-logo="./pic/logosHustler TV.png" group-title="CR频道",Hustler TV
-http://88b9da48.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/1064/manifest.m3u8$IPV4•线路1
-#EXTINF:-1 tvg-id="2" tvg-name="Hustler TV" tvg-logo="./pic/logosHustler TV.png" group-title="CR频道",Hustler TV
-http://88b9da48.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/1064/manifest.m3u8$IPV4•线路2
+http://88b9da48.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/244/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="Hustler HD" tvg-logo="./pic/logosHustler HD.png" group-title="CR频道",Hustler HD
+http://88b9da48.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/244/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="RedLight HD" tvg-logo="./pic/logosRedLight HD.png" group-title="CR频道",RedLight HD
-http://88b9da48.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/242/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/242/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="RedLight HD" tvg-logo="./pic/logosRedLight HD.png" group-title="CR频道",RedLight HD
-http://88b9da48.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/242/manifest.m3u8$IPV4•线路2
+http://88b9da48.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/242/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="RedLight HD" tvg-logo="./pic/logosRedLight HD.png" group-title="CR频道",RedLight HD
+http://88b9da48.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/242/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="GONZO" tvg-logo="./pic/logosGONZO.png" group-title="CR频道",GONZO
 https://dqhxk7sbp7xog.cloudfront.net/hls-live/goodtv/_definst_/liveevent/live-ch2-2.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="GONZO" tvg-logo="./pic/logosGONZO.png" group-title="CR频道",GONZO
@@ -152,99 +216,145 @@ http://165.154.226.214:50007/of-litv-ftv17/index.m3u8?proxy=true$IPV4•线路2
 #EXTINF:-1 tvg-id="3" tvg-name="GONZO" tvg-logo="./pic/logosGONZO.png" group-title="CR频道",GONZO
 http://live-350k.streamingfast.net/hls-live/goodtv/_definst_/liveevent/live-ch2-1.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="Defloration" tvg-logo="./pic/logosDefloration.png" group-title="CR频道",Defloration
-http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/20089/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/20089/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="Defloration" tvg-logo="./pic/logosDefloration.png" group-title="CR频道",Defloration
-http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/20089/manifest.m3u8$IPV4•线路2
+http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/20089/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="Defloration" tvg-logo="./pic/logosDefloration.png" group-title="CR频道",Defloration
+http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/20089/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="BANG" tvg-logo="./pic/logosBANG.png" group-title="CR频道",BANG
-http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6174/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/6174/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="BANG" tvg-logo="./pic/logosBANG.png" group-title="CR频道",BANG
-http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6174/manifest.m3u8$IPV4•线路2
+http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6174/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="BANG" tvg-logo="./pic/logosBANG.png" group-title="CR频道",BANG
+http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6174/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="CHERRYPIMPS" tvg-logo="./pic/logosCHERRYPIMPS.png" group-title="CR频道",CHERRYPIMPS
-http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6185/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/6185/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="CHERRYPIMPS" tvg-logo="./pic/logosCHERRYPIMPS.png" group-title="CR频道",CHERRYPIMPS
-http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6185/manifest.m3u8$IPV4•线路2
+http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6185/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="CHERRYPIMPS" tvg-logo="./pic/logosCHERRYPIMPS.png" group-title="CR频道",CHERRYPIMPS
+http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6185/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="CUMLOUDER" tvg-logo="./pic/logosCUMLOUDER.png" group-title="CR频道",CUMLOUDER
-http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6189/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/6189/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="CUMLOUDER" tvg-logo="./pic/logosCUMLOUDER.png" group-title="CR频道",CUMLOUDER
-http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6189/manifest.m3u8$IPV4•线路2
+http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6189/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="CUMLOUDER" tvg-logo="./pic/logosCUMLOUDER.png" group-title="CR频道",CUMLOUDER
+http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6189/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="CUM4K" tvg-logo="./pic/logosCUM4K.png" group-title="CR频道",CUM4K
-http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6190/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/6190/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="CUM4K" tvg-logo="./pic/logosCUM4K.png" group-title="CR频道",CUM4K
-http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6190/manifest.m3u8$IPV4•线路2
+http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6190/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="CUM4K" tvg-logo="./pic/logosCUM4K.png" group-title="CR频道",CUM4K
+http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6190/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="DAUGHTERSWAP" tvg-logo="./pic/logosDAUGHTERSWAP.png" group-title="CR频道",DAUGHTERSWAP
-http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6191/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/6191/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="DAUGHTERSWAP" tvg-logo="./pic/logosDAUGHTERSWAP.png" group-title="CR频道",DAUGHTERSWAP
-http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6191/manifest.m3u8$IPV4•线路2
+http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6191/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="DAUGHTERSWAP" tvg-logo="./pic/logosDAUGHTERSWAP.png" group-title="CR频道",DAUGHTERSWAP
+http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6191/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="DIGITALPLAYGROUND" tvg-logo="./pic/logosDIGITALPLAYGROUND.png" group-title="CR频道",DIGITALPLAYGROUND
-http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6196/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/6196/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="DIGITALPLAYGROUND" tvg-logo="./pic/logosDIGITALPLAYGROUND.png" group-title="CR频道",DIGITALPLAYGROUND
-http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6196/manifest.m3u8$IPV4•线路2
+http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6196/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="DIGITALPLAYGROUND" tvg-logo="./pic/logosDIGITALPLAYGROUND.png" group-title="CR频道",DIGITALPLAYGROUND
+http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6196/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="FakeTaxi" tvg-logo="./pic/logosFakeTaxi.png" group-title="CR频道",FakeTaxi
-http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6202/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/6202/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="FakeTaxi" tvg-logo="./pic/logosFakeTaxi.png" group-title="CR频道",FakeTaxi
-http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6202/manifest.m3u8$IPV4•线路2
+http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6202/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="FakeTaxi" tvg-logo="./pic/logosFakeTaxi.png" group-title="CR频道",FakeTaxi
+http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6202/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="AD001" tvg-logo="./pic/logosAD001.png" group-title="CR频道",AD001
 https://t33.cdn2020.com/video/m3u8/2025/10/30/b820f5aa/index.m3u8$IPV4
 #EXTINF:-1 tvg-id="1" tvg-name="MYLF" tvg-logo="./pic/logosMYLF.png" group-title="CR频道",MYLF
-http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6216/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/6216/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="MYLF" tvg-logo="./pic/logosMYLF.png" group-title="CR频道",MYLF
-http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6216/manifest.m3u8$IPV4•线路2
+http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6216/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="MYLF" tvg-logo="./pic/logosMYLF.png" group-title="CR频道",MYLF
+http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6216/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="HitZefrer" tvg-logo="./pic/logosHitZefrer.png" group-title="CR频道",HitZefrer
-http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6220/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/6220/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="HitZefrer" tvg-logo="./pic/logosHitZefrer.png" group-title="CR频道",HitZefrer
-http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6220/manifest.m3u8$IPV4•线路2
+http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6220/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="HitZefrer" tvg-logo="./pic/logosHitZefrer.png" group-title="CR频道",HitZefrer
+http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6220/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="LittleAsians" tvg-logo="./pic/logosLittleAsians.png" group-title="CR频道",LittleAsians
-http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6230/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/6230/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="LittleAsians" tvg-logo="./pic/logosLittleAsians.png" group-title="CR频道",LittleAsians
-http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6230/manifest.m3u8$IPV4•线路2
+http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6230/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="LittleAsians" tvg-logo="./pic/logosLittleAsians.png" group-title="CR频道",LittleAsians
+http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6230/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="BangBros" tvg-logo="./pic/logosBangBros.png" group-title="CR频道",BangBros
-http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6235/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/6235/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="BangBros" tvg-logo="./pic/logosBangBros.png" group-title="CR频道",BangBros
-http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6235/manifest.m3u8$IPV4•线路2
+http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6235/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="BangBros" tvg-logo="./pic/logosBangBros.png" group-title="CR频道",BangBros
+http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6235/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="NaughtyAmerica" tvg-logo="./pic/logosNaughtyAmerica.png" group-title="CR频道",NaughtyAmerica
-http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6237/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/6237/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="NaughtyAmerica" tvg-logo="./pic/logosNaughtyAmerica.png" group-title="CR频道",NaughtyAmerica
-http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6237/manifest.m3u8$IPV4•线路2
+http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6237/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="NaughtyAmerica" tvg-logo="./pic/logosNaughtyAmerica.png" group-title="CR频道",NaughtyAmerica
+http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6237/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="Public Agent" tvg-logo="./pic/logosPublic Agent.png" group-title="CR频道",Public Agent
-http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6246/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/6246/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="Public Agent" tvg-logo="./pic/logosPublic Agent.png" group-title="CR频道",Public Agent
-http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6246/manifest.m3u8$IPV4•线路2
+http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6246/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="Public Agent" tvg-logo="./pic/logosPublic Agent.png" group-title="CR频道",Public Agent
+http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6246/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="RealityKings" tvg-logo="./pic/logosRealityKings.png" group-title="CR频道",RealityKings
-http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6247/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/6247/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="RealityKings" tvg-logo="./pic/logosRealityKings.png" group-title="CR频道",RealityKings
-http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6247/manifest.m3u8$IPV4•线路2
+http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6247/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="RealityKings" tvg-logo="./pic/logosRealityKings.png" group-title="CR频道",RealityKings
+http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6247/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="HOT HD" tvg-logo="./pic/logosHOT HD.png" group-title="CR频道",HOT HD
-http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6275/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/6275/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="HOT HD" tvg-logo="./pic/logosHOT HD.png" group-title="CR频道",HOT HD
-http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6275/manifest.m3u8$IPV4•线路2
+http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6275/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="HOT HD" tvg-logo="./pic/logosHOT HD.png" group-title="CR频道",HOT HD
+http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6275/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="HotPleasure" tvg-logo="./pic/logosHotPleasure.png" group-title="CR频道",HotPleasure
-http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6277/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/6277/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="HotPleasure" tvg-logo="./pic/logosHotPleasure.png" group-title="CR频道",HotPleasure
-http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6277/manifest.m3u8$IPV4•线路2
+http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6277/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="HotPleasure" tvg-logo="./pic/logosHotPleasure.png" group-title="CR频道",HotPleasure
+http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6277/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="SEXY HOT" tvg-logo="./pic/logosSEXY HOT.png" group-title="CR频道",SEXY HOT
-http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6282/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/6282/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="SEXY HOT" tvg-logo="./pic/logosSEXY HOT.png" group-title="CR频道",SEXY HOT
-http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6282/manifest.m3u8$IPV4•线路2
+http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6282/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="SEXY HOT" tvg-logo="./pic/logosSEXY HOT.png" group-title="CR频道",SEXY HOT
+http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6282/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="VENUS" tvg-logo="./pic/logosVENUS.png" group-title="CR频道",VENUS
-http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6284/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/6284/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="VENUS" tvg-logo="./pic/logosVENUS.png" group-title="CR频道",VENUS
-http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6284/manifest.m3u8$IPV4•线路2
+http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6284/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="VENUS" tvg-logo="./pic/logosVENUS.png" group-title="CR频道",VENUS
+http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6284/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="XYPLUS" tvg-logo="./pic/logosXYPLUS.png" group-title="CR频道",XYPLUS
-http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6288/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/6288/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="XYPLUS" tvg-logo="./pic/logosXYPLUS.png" group-title="CR频道",XYPLUS
-http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6288/manifest.m3u8$IPV4•线路2
+http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6288/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="XYPLUS" tvg-logo="./pic/logosXYPLUS.png" group-title="CR频道",XYPLUS
+http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6288/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="SuperOne" tvg-logo="./pic/logosSuperOne.png" group-title="CR频道",SuperOne
-http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6298/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/6298/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="SuperOne" tvg-logo="./pic/logosSuperOne.png" group-title="CR频道",SuperOne
-http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6298/manifest.m3u8$IPV4•线路2
+http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6298/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="SuperOne" tvg-logo="./pic/logosSuperOne.png" group-title="CR频道",SuperOne
+http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6298/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="BLACKED" tvg-logo="./pic/logosBLACKED.png" group-title="CR频道",BLACKED
-http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6268/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/6268/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="BLACKED" tvg-logo="./pic/logosBLACKED.png" group-title="CR频道",BLACKED
-http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6268/manifest.m3u8$IPV4•线路2
+http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6268/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="BLACKED" tvg-logo="./pic/logosBLACKED.png" group-title="CR频道",BLACKED
+http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6268/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="NewSeneation" tvg-logo="./pic/logosNewSeneation.png" group-title="CR频道",NewSeneation
 https://d3pxo1qcgzxtxs.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-linear-amc-hlsv3/5ab832c0-311a-4705-9535-5e54ad64b21e/5.m3u8$IPV4
 #EXTINF:-1 tvg-id="1" tvg-name="Vivid Red HD" tvg-logo="./pic/logosVivid Red HD.png" group-title="CR频道",Vivid Red HD
-http://88b9da48.kazmazpaz.ru/iptv/P6V9E2UWSH32FK/2162/manifest.m3u8$IPV4
+http://0v6ltnhf.virelloso.top/iptv/P6V9E2UWSH32FK/2162/index.m3u8$IPV4•线路1
+#EXTINF:-1 tvg-id="2" tvg-name="Vivid Red HD" tvg-logo="./pic/logosVivid Red HD.png" group-title="CR频道",Vivid Red HD
+http://88b9da48.kazmazpaz.ru/iptv/P6V9E2UWSH32FK/2162/manifest.m3u8$IPV4•线路2
 #EXTINF:-1 tvg-id="1" tvg-name="Кино 18+ International" tvg-logo="./pic/logosКино 18+ International.png" group-title="午夜频道",Кино 18+ International
 https://dash2.antik.sk/live/kvartal_tv/playlist.m3u8$IPV4
 #EXTINF:-1 tvg-id="1" tvg-name="松視1台" tvg-logo="./pic/logos松視1台.png" group-title="台湾频道",松視1台
@@ -370,23 +480,29 @@ tvbus://3ii8oMcMAuGfgSU2RY7LgNAuLQqoPkGAzy9rn9juBGb4n8Jtvp$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="NIGHT TV HD" tvg-logo="./pic/logosNIGHT TV HD.png" group-title="俄罗斯",NIGHT TV HD
 tvbus://3ii8oMcMAuGfgSU2RrR3KJigKs9X3pia8YbHeiPgB2xb7b4MsR$IPV4•线路2
 #EXTINF:-1 tvg-id="1" tvg-name="REALITY KINGS TV" tvg-logo="./pic/logosREALITY KINGS TV.png" group-title="俄罗斯",REALITY KINGS TV
-http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6266/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/6266/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="REALITY KINGS TV" tvg-logo="./pic/logosREALITY KINGS TV.png" group-title="俄罗斯",REALITY KINGS TV
-http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6266/manifest.m3u8$IPV4•线路2
+http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6266/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="REALITY KINGS TV" tvg-logo="./pic/logosREALITY KINGS TV.png" group-title="俄罗斯",REALITY KINGS TV
+http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6266/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="DUSK TV" tvg-logo="./pic/logosDUSK TV.png" group-title="俄罗斯",DUSK TV
 https://stream.dbstvstlucia.com/hls/dbstv_main.m3u8$IPV4
 #EXTINF:-1 tvg-id="1" tvg-name="BALKAN EROTIC" tvg-logo="./pic/logosBALKAN EROTIC.png" group-title="俄罗斯",BALKAN EROTIC
-http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6270/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/6270/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="BALKAN EROTIC" tvg-logo="./pic/logosBALKAN EROTIC.png" group-title="俄罗斯",BALKAN EROTIC
-http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6270/manifest.m3u8$IPV4•线路2
+http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6270/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="BALKAN EROTIC" tvg-logo="./pic/logosBALKAN EROTIC.png" group-title="俄罗斯",BALKAN EROTIC
+http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6270/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="SUPERONE" tvg-logo="./pic/logosSUPERONE.png" group-title="俄罗斯",SUPERONE
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709465.m3u8$IPV4
 #EXTINF:-1 tvg-id="1" tvg-name="RUSSIAN" tvg-logo="./pic/logosRUSSIAN.png" group-title="俄罗斯",RUSSIAN
 http://hostengine.live:25461/RayMcDatt56/Uld2rukiJBuCd5GC/161350$IPV4
 #EXTINF:-1 tvg-id="1" tvg-name="DORCEL XXX HD" tvg-logo="./pic/logosDORCEL XXX HD.png" group-title="俄罗斯",DORCEL XXX HD
-http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6281/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/6281/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="DORCEL XXX HD" tvg-logo="./pic/logosDORCEL XXX HD.png" group-title="俄罗斯",DORCEL XXX HD
-http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6281/manifest.m3u8$IPV4•线路2
+http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6281/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="DORCEL XXX HD" tvg-logo="./pic/logosDORCEL XXX HD.png" group-title="俄罗斯",DORCEL XXX HD
+http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6281/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="OLDTIMER HD" tvg-logo="./pic/logosOLDTIMER HD.png" group-title="俄罗斯",OLDTIMER HD
 tvbus://3Z9hcpp1W7yCbtrgqzoCquUgwwBNrJ4PjGHDKHC7R327Lcah48$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="OLDTIMER HD" tvg-logo="./pic/logosOLDTIMER HD.png" group-title="俄罗斯",OLDTIMER HD
@@ -563,6 +679,8 @@ https://videoserver.tmcreativos.com:19360/dcsajkpvrh/dcsajkpvrh.m3u8$IPV4
 http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/221256$IPV4
 #EXTINF:-1 tvg-id="1" tvg-name="SUPER ONE XXX" tvg-logo="./pic/logosSUPER ONE XXX.png" group-title="俄罗斯",SUPER ONE XXX
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709446.m3u8$IPV4
+#EXTINF:-1 tvg-id="1" tvg-name="Prive TV XXX" tvg-logo="./pic/logosPrive TV XXX.png" group-title="俄罗斯",Prive TV XXX
+https://s121.ipcamlive.com/streams/79kaqwjr2vmz4enfw/stream.m3u8$IPV4
 #EXTINF:-1 tvg-id="1" tvg-name="Venus TV XXX" tvg-logo="./pic/logosVenus TV XXX.png" group-title="俄罗斯",Venus TV XXX
 https://verso.coopcom.cl/live/SHf6GLCpn4hDSpWdzaDzgX0ciU82/index.m3u8$IPV4
 #EXTINF:-1 tvg-id="1" tvg-name="Zest TV XXX" tvg-logo="./pic/logosZest TV XXX.png" group-title="俄罗斯",Zest TV XXX
@@ -624,9 +742,11 @@ tvbus://4LHYkUCsA3vxw6Vi4pqaZ8NTphk8BUdbViqRkH94Ee3zeXs8wf$IPV4•线路2
 #EXTINF:-1 tvg-id="1" tvg-name="Teen Red TV" tvg-logo="./pic/logosTeen Red TV.png" group-title="俄罗斯",Teen Red TV
 https://hls02ns.antenaplay.ro/hls/inedit-tv-hd/index.m3u8$IPV4
 #EXTINF:-1 tvg-id="1" tvg-name="Trans Angels" tvg-logo="./pic/logosTrans Angels.png" group-title="俄罗斯",Trans Angels
-http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6259/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/6259/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="Trans Angels" tvg-logo="./pic/logosTrans Angels.png" group-title="俄罗斯",Trans Angels
-http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6259/manifest.m3u8$IPV4•线路2
+http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6259/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="Trans Angels" tvg-logo="./pic/logosTrans Angels.png" group-title="俄罗斯",Trans Angels
+http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6259/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="Vixen HD" tvg-logo="./pic/logosVixen HD.png" group-title="俄罗斯",Vixen HD
 https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/476937.m3u8$IPV4
 #EXTINF:-1 tvg-id="1" tvg-name="Wicked" tvg-logo="./pic/logosWicked.png" group-title="俄罗斯",Wicked
@@ -660,9 +780,11 @@ https://www.iesdouyin.com/aweme/v1/playwm/?video_id=v0200f310000bt8c334lftubd6er
 #EXTINF:-1 tvg-id="1" tvg-name="Dancing Bear" tvg-logo="./pic/logosDancing Bear.png" group-title="俄罗斯",Dancing Bear
 https://www.iesdouyin.com/aweme/v1/playwm/?video_id=v0200fg10000c7qaabrc77ucr5apups0&ratio=720p&line=0$IPV4
 #EXTINF:-1 tvg-id="1" tvg-name="PINK EROTICA 1" tvg-logo="./pic/logosPINK EROTICA 1.png" group-title="俄罗斯",PINK EROTICA 1
-http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6255/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/6255/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="PINK EROTICA 1" tvg-logo="./pic/logosPINK EROTICA 1.png" group-title="俄罗斯",PINK EROTICA 1
-http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6255/manifest.m3u8$IPV4•线路2
+http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6255/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="PINK EROTICA 1" tvg-logo="./pic/logosPINK EROTICA 1.png" group-title="俄罗斯",PINK EROTICA 1
+http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/6255/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="Family Swap" tvg-logo="./pic/logosFamily Swap.png" group-title="俄罗斯",Family Swap
 https://family-rakuten-tv-uk.fast.rakuten.tv/v1/manifest/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6203/0426b7a3-6dd5-4a24-ac4c-22227a2b2f9d/4.m3u8$IPV4
 #EXTINF:-1 tvg-id="1" tvg-name="Family Strokes" tvg-logo="./pic/logosFamily Strokes.png" group-title="俄罗斯",Family Strokes
@@ -708,7 +830,9 @@ http://sansat.net:88/HhPRf2nAlsVeRU9/AnzgPldGC8OHsyY/96284$IPV4
 #EXTINF:-1 tvg-id="1" tvg-name="20152015" tvg-logo="./pic/logos20152015.png" group-title="俄罗斯",20152015
 https://v.imgstream2.com/n/wrqfhaakuw/wrqfhaakuw.m3u8$IPV4
 #EXTINF:-1 tvg-id="1" tvg-name="20212021" tvg-logo="./pic/logos20212021.png" group-title="俄罗斯",20212021
-https://cors.isteed.cc/https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/N3RD/W/CRIMETVPV2.mkv$IPV4
+https://cors.isteed.cc/https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/N3RD/W/CRIMETVPV2.mkv$IPV4•线路1
+#EXTINF:-1 tvg-id="2" tvg-name="20212021" tvg-logo="./pic/logos20212021.png" group-title="俄罗斯",20212021
+http://tc-tct.douyucdn2.cn/dyliveflv1a/1863767rkpl2_2000p.m3u8?wsAuth=e06e8fc59b6e23439332b7caf1b2687d&token=cpn-androidmpro-0-1863767-7b520f6fe0a2b18d8fe12b672922635bfc8c2d455179f350&logo=0&expire=0&did=d010b07dcb997ada9934081c873542f0&origin=tct&vhost=play2$IPV4•线路2
 #EXTINF:-1 tvg-id="1" tvg-name="23202320" tvg-logo="./pic/logos23202320.png" group-title="俄罗斯",23202320
 https://play92332.com/20220322/Sflw8j5Z/1802kb/hls/index.m3u8$IPV4
 #EXTINF:-1 tvg-id="1" tvg-name="31513151" tvg-logo="./pic/logos31513151.png" group-title="俄罗斯",31513151
@@ -760,9 +884,11 @@ http://iptv.jxpan.vip:18888/aio/huya/30080169$IPV4
 #EXTINF:-1 tvg-id="1" tvg-name="VISIT-X" tvg-logo="./pic/logosVISIT-X.png" group-title="频道1",VISIT-X
 http://stream.visit-x.tv:1935/vxtv/live/playlist.m3u8$IPV4
 #EXTINF:-1 tvg-id="1" tvg-name="LEGAL" tvg-logo="./pic/logosLEGAL.png" group-title="频道2",LEGAL
-http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/20090/manifest.m3u8$IPV4•线路1
+http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/20090/index.m3u8$IPV4•线路1
 #EXTINF:-1 tvg-id="2" tvg-name="LEGAL" tvg-logo="./pic/logosLEGAL.png" group-title="频道2",LEGAL
-http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/20090/manifest.m3u8$IPV4•线路2
+http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/20090/manifest.m3u8$IPV4•线路2
+#EXTINF:-1 tvg-id="3" tvg-name="LEGAL" tvg-logo="./pic/logosLEGAL.png" group-title="频道2",LEGAL
+http://d029dcec.kazmazpaz.ru/iptv/NERH9UMA84Z6UU/20090/manifest.m3u8$IPV4•线路3
 #EXTINF:-1 tvg-id="1" tvg-name="DDF" tvg-logo="./pic/logosDDF.png" group-title="频道2",DDF
 https://dash4.antik.sk/live/test_zdf_avc_25p/playlist.m3u8$IPV4
 #EXTINF:-1 tvg-id="1" tvg-name="angel" tvg-logo="./pic/logosangel.png" group-title="频道3",angel
