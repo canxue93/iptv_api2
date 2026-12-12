@@ -1,5 +1,5 @@
 更新日期,#genre#
-2026-12-11,https://cnb.cool/junchao.tang/jtv/-/git/raw/main/Pictures/Robot.mp4
+2026-12-12,https://cnb.cool/junchao.tang/jtv/-/git/raw/main/Pictures/Robot.mp4
 CR频道,#genre#
 METART,http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/6233/index.m3u8$IPV4•线路1
 METART,http://d029dcec.kazmazpaz.ru/iptv/HLVUU64TK3EUVKBV5CNRZH4Q/6233/manifest.m3u8$IPV4•线路2
@@ -224,23 +224,23 @@ ADULT 3,tvbus://3nKHqqC6PpjSgVjin3xodFrWNhMnnB9Yd2sjQn7rrSyF6V48Xf$IPV4•线路
 ADULT 8,tvbus://4kX57AbBFf3yPpdpGTnZsTZTeXgARcAAyMCMTWJL1W864t3v5E$IPV4•线路1
 ADULT 8,tvbus://4kX57AbBFf3yPpdpGdnvM5UGyUVJJe3Jm989bvAkiBekpC2sdA$IPV4•线路2
 Mature NL,http://live.mycamtv.com/bigtits.m3u8$IPV4
-BLUE HUSTLER HD,http://ysift55.xyz/live/EYUQB6N/44ASXGS/1088233.ts$IPV4
+BLUE HUSTLER HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1088233.ts$IPV4
 EROX HD,tvbus://3GN7Ynqnc45w6YAnCqPhknHwQmBdr8Po4bDAjQcwEE7iPLSCe4$IPV4•线路1
 EROX HD,tvbus://3GN7Ynqnc45w6YAnCgkW5PSpDbgaiuw74gypdvMDBzheF9fc2r$IPV4•线路2
-PLAYBOY TV,http://ysift55.xyz/live/EYUQB6N/44ASXGS/269917.ts$IPV4
+PLAYBOY TV,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/269917.ts$IPV4
 SIRINA 1 FHD,tvbus://3YpNaHBYR8Cwd4Eir8Q6WnTdgVAodG3L58b7EhhPLcvH3VpyJM$IPV4•线路1
 SIRINA 1 FHD,tvbus://3YpNaHBYR8Cwd4EirEfv5FuVAEHSgfYQAHYyWytRzK1LjgH18d$IPV4•线路2
-SIRINA 2 FHD,http://ysift55.xyz/live/EYUQB6N/44ASXGS/71507.ts$IPV4
+SIRINA 2 FHD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/71507.ts$IPV4
 SIRINA 3 FHD,tvbus://3FEVKq9g5BEwqYzib19hsMHk1nfLE6d4MD8HNNAuUSssrf7gPe$IPV4•线路1
 SIRINA 3 FHD,tvbus://3FEVKq9g5BEwqYzibFYmocseXebUJxEnacPgnVUZwX9tyFDRvh$IPV4•线路2
-SUGARBABES FHD,http://ysift55.xyz/live/EYUQB6N/44ASXGS/1382478.ts$IPV4
+SUGARBABES FHD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1382478.ts$IPV4
 LEO TV,http://23.237.104.106:8080/USA_WE_TV/tracks-v1a1/mono.m3u8$IPV4
 COUGARS TV HD,http://162.212.178.70:4842/bysid/802,239.108.3.34:49152$IPV4•线路1
 COUGARS TV HD,http://162.212.178.69:4442/bysid/802,236.4.3.34:49152$IPV4•线路2
 COUGARS TV HD,http://162.212.178.69:4042/bysid/802,236.0.3.34:49152$IPV4•线路3
-EXEGIRLS TV HD,http://ysift55.xyz/live/EYUQB6N/44ASXGS/1403615.ts$IPV4
+EXEGIRLS TV HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1403615.ts$IPV4
 APHRODITE TV HD,http://162.212.178.69:4242/bysid/10,236.2.0.10:49152$IPV4
-FRANCESEX TV HD,http://ysift55.xyz/live/EYUQB6N/44ASXGS/169717.ts$IPV4
+FRANCESEX TV HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/169717.ts$IPV4
 NIGHT TV HD,tvbus://3ii8oMcMAuGfgSU2RY7LgNAuLQqoPkGAzy9rn9juBGb4n8Jtvp$IPV4•线路1
 NIGHT TV HD,tvbus://3ii8oMcMAuGfgSU2RrR3KJigKs9X3pia8YbHeiPgB2xb7b4MsR$IPV4•线路2
 REALITY KINGS TV,http://0v6ltnhf.virelloso.top/iptv/ZPL2GUWSWTLDE8K675YQCPRZ/6266/index.m3u8$IPV4•线路1
@@ -264,7 +264,7 @@ BIG TITS 3,tvbus://37MLQNqRJn8bWQw57TCNkFSBn2aWRjpFxsH9BKs1M97raQFD1N$IPV4•线
 BIG TITS 3,tvbus://37MLQNqRJn8bWQw57Mkhu3zWJ1fYE3t6cTZgGtXkN1KkKVkudk$IPV4•线路2
 BIG TITS 3,http://tv.cloudcdn.me:80/live.ts?channelId=133115&uid=10223&deviceMac=00:1A:79:F2:0F:96&deviceSn=84F4AB37DF6E6$IPV4•线路3
 BIG TITS 3,http://31.43.191.125:8080/restream/restream/34632$IPV4•线路4
-BIG TITS 3,http://ysift55.xyz/live/EYUQB6N/44ASXGS/1052430.ts$IPV4•线路5
+BIG TITS 3,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/1052430.ts$IPV4•线路5
 BABES TV,http://31.43.191.125:8080/restream/restream/34633$IPV4
 SLTV ADULT 1 HD,https://dash2.antik.sk/live/test_slo1_tizen/playlist.m3u8$IPV4
 SLTV ADULT 2 HD,https://dash2.antik.sk/live/test_slo2_tizen/playlist.m3u8$IPV4
@@ -279,9 +279,9 @@ JULESJORDAN 1,http://162.212.178.70:4842/bysid/812,239.108.3.44:49152$IPV4•线
 JULESJORDAN 1,http://162.212.178.69:4442/bysid/812,236.4.3.44:49152$IPV4•线路2
 JULESJORDAN 1,http://162.212.178.69:4042/bysid/812,236.0.3.44:49152$IPV4•线路3
 MOFOS 1,https://test02.mdn.ors.at/orf/orf1/qxa/manifest.m3u8$IPV4
-BLUETV GANGBANG HD,http://ysift55.xyz/live/EYUQB6N/44ASXGS/269827.ts$IPV4
-FUXTV DEEPER HD,http://ysift55.xyz/live/EYUQB6N/44ASXGS/521134.ts$IPV4
-REDLIGHTTV NEW SENSATIONS HD,http://ysift55.xyz/live/EYUQB6N/44ASXGS/332166.ts$IPV4
+BLUETV GANGBANG HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/269827.ts$IPV4
+FUXTV DEEPER HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/521134.ts$IPV4
+REDLIGHTTV NEW SENSATIONS HD,http://ysift55.xyz/live/9F54C43547F0/28EB3B5ABFD4/332166.ts$IPV4
 SEXBOX 2,http://ebsonairios.ebs.co.kr/ebs2tablet500k/tablet500k/ebs2tablet500k.index.m3u8?$IPV4
 SLTV PORNBOX 1,http://rtmp.tvpro-online.ru/hls/ch1.m3u8$IPV4
 Babes,http://212.102.38.45/live/test_basbes_hd_hevc/playlist.m3u8$IPV4
@@ -343,7 +343,6 @@ SHALUN TV,tvbus://3yVrUcMTVTzh2rVZ6B9sa2AyJ6xvXc5r9jTtCuxNSmJYWGRV3u$IPV4•线�
 CANDY TV,https://videoserver.tmcreativos.com:19360/dcsajkpvrh/dcsajkpvrh.m3u8$IPV4
 FAP TV 4,http://tv-213424.ifiesta.net:80/TV-7926745948196/892281004173/221256$IPV4
 SUPER ONE XXX,https://cdn.metvbox.stream/v2/live/hv5gxvmgu90u/b490f5a4578e0e98/709446.m3u8$IPV4
-Prive TV XXX,https://s121.ipcamlive.com/streams/79kaqwjr2vmz4enfw/stream.m3u8$IPV4
 Venus TV XXX,https://verso.coopcom.cl/live/SHf6GLCpn4hDSpWdzaDzgX0ciU82/index.m3u8$IPV4
 Zest TV XXX,http://138.201.201.47/playlist.php?id=belsattv$IPV4
 XXX Live Cams,http://cdn.adultiptv.net/livecams.m3u8$IPV4
